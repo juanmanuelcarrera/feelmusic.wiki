@@ -22,6 +22,12 @@ Entonces pensamos, ¿por qué no jugar nosotros con la música y hacerla nuestra
 
 ## Descripción:
 
+### Descripción general
+
+FeelMusic es una forma perfecta para adentrarte en el mundo de  la música y ser tú mismo, con el movimiento de tu cuerpo, el compositor de tus propias canciones. Esta app móvil es la mejor manera de divertirse mientras creamos nuestras melodías simplemente con tu dispositivo móvil, pasión e imaginación. ¡Así que empieza a jugar y siente la música como nunca antes lo habías hecho!
+
+### Descripción específica
+
 El objetivo del proyecto consistirá en el diseño e implementación de una solución se software para dispositivos móviles que producirá sonidos en base al movimiento.
 
 La aplicación fragmentará el área alrededor del usuario en distintos segmentos, donde cada uno de estos será asociado a su correspondiente instrumento musical. Cuando el usuario realice un gesto con su smartphone, utilizando la información propiciada por los distintos sensores del dispositivo móvil, se detectará que tipo de gesto y en cual de las distintas áreas se ha realizado para reproducir el sonido correspondiente al gesto y a la zona en la que se ha realizado el gesto.
