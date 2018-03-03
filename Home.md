@@ -38,13 +38,4 @@ En el apartado de tecnologías, crearemos la aplicación móvil, para Android e 
 
 En caso de obtener un rendimiento bajo o, llegados a cierto punto, querer añadir funcionalidad más compleja, que requiera de una mayor capacidad de cómputo, se plantea la opción de utilizar **Node.js** para crear una aplicación en un dispositivo con las características necesarias, que hará las veces de servidor y gestor de música, recibiendo y procesando los datos de los sensores del dispositivo móvil.
 
-## Planificación
-
-La planificación del proyecto se estructurará en torno a tres hitos:
-
-1. Elaboración y presentación del documento de concepto. Este primer hito se plantea para el 4 de Marzo de 2018 y contendrá las siguientes tareas:
-⋅⋅1. Concreción de la idea de proyecto.
-1. Redacción del documento de concepto.
-1. Presentación del documento de concepto.
-
 ## Referencias
