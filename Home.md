@@ -16,7 +16,7 @@
 
 O, a quién no le ha pasado alguna vez, que con un par de notas musicales, haya sido capaz de recordar situaciones pasadas olvidas. Situaciones capaces de sacar una sonrisa o evocar un recuerdo tan triste, que te remueva por dentro y te acongoje. Ambos recuerdos son muy diferentes, pero tienen algo en común, son capaces de emocionarte. La música, es capaz de jugar con tus emociones. Este es el poder de la música.
 
-Entonces pensamos, ¿por qué no jugar nosotros con la música y hacerla nuestra?. Y, con esta premisa en mente, tuvimos claro nuestra parte multimedia a explotar, pero aún nos faltaba algo. Como ingenieros y tecnólogos, necesitábamos algo más que componer melodías desde la pantalla del ordenador, y de aquí surgió nuestra idea. O más bien, la pregunta que dio paso a nuestra motivación.
+Entonces pensamos, ¿por qué no jugar nosotros con la música y hacerla nuestra?. Y, con esta premisa en mente, tuvimos claro nuestra parte multimedia a explotar, pero aún nos faltaba algo. Como ingenieros y tecnólogos, necesitábamos algo más que componer melodías desde la pantalla del ordenador, nos faltaba esa parte disruptora capaz de transformar una idea monótona y aburrida en un reto novedoso y divertido. De aquí surgió nuestra idea o, más bien, la pregunta que dio paso a nuestra motivación.
 
 ¿Por qué no sentir la música?
 
