@@ -24,7 +24,7 @@ Entonces pensamos, ¿por qué no jugar nosotros con la música y hacerla nuestra
 
 ### Descripción general
 
-FeelMusic es una forma perfecta para adentrarte en el mundo de  la música y ser tú mismo, con el movimiento de tu cuerpo, el compositor de tus propias canciones. Esta app móvil es la mejor manera de divertirse mientras creamos nuestras melodías simplemente con tu dispositivo móvil, pasión e imaginación. ¡Así que empieza a jugar y siente la música como nunca antes lo habías hecho!
+FeelMusic es una forma perfecta para adentrarte en el mundo de  la música y ser tú mismo, con el movimiento de tu cuerpo, el compositor de tus propias canciones. Esta app móvil es la mejor manera de divertirte mientras creas tus melodías simplemente con tu dispositivo móvil, pasión e imaginación. ¡Así que empieza a jugar y siente la música como nunca antes lo habías hecho!
 
 ### Descripción específica
 
