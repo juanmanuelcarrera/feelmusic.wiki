@@ -35,6 +35,7 @@ Cuando el usuario realice un movimiento con su smartphone, utilizando la informa
 ### Tecnologías
 
 En el apartado de tecnologías, crearemos la aplicación móvil, para Android e iOS, empleando React Native. **React Native** es un framework desarrollado por Facebook, que nos va a permitir crear una aplicación móvil nativa utilizando JavaScript y React y, hacer uso de componentes y hardware nativo del dispositivo como los sensores o sistema de audio.
+
 En caso de obtener un rendimiento bajo o, llegados a cierto punto, querer añadir funcionalidad más compleja, que requiera de una mayor capacidad de cómputo, se plantea la opción de utilizar **Node.js** para crear una aplicación en un dispositivo con las características necesarias, que hará las veces de servidor y gestor de música, recibiendo y procesando los datos de los sensores del dispositivo móvil.
 
 ## Referencias
