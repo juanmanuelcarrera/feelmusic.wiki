@@ -43,6 +43,7 @@ En caso de obtener un rendimiento bajo o, llegados a cierto punto, querer añadi
 La planificación del proyecto se estructurará en torno a tres hitos:
 
 1. Elaboración y presentación del documento de concepto. Este primer hito se plantea para el 4 de Marzo de 2018 y contendrá las siguientes tareas:
+
 1.1. Concreción de la idea de proyecto.
 1. Redacción del documento de concepto.
 1. Presentación del documento de concepto.
