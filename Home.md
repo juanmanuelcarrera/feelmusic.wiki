@@ -2,7 +2,7 @@
 
 ## Grupo 2
 
-## Participantes: 
+## Participantes
 
 * Juan Manuel Carrera
 * José Miguel Sarasola
@@ -10,7 +10,7 @@
 * Edgar Escobar
 
 
-## Motivación:
+## Motivación
 
 ¿A quién no le gusta la música?  A todo el mundo, en mayor o menor medida, ya sea un género u otro: jazz, pop, rap, hip hop, rock, soul…; nos gusta la música. Es más, aunque tengamos ciertas preferencias, en lo que a gustos musicales se refiere, es muy probable que nos hayamos sentido atraídos por ritmos desconocidos, que nunca antes habíamos escuchado. 
 
@@ -20,7 +20,7 @@ Entonces pensamos, ¿por qué no jugar nosotros con la música y hacerla nuestra
 
 ¿Por qué no sentir la música?
 
-## Descripción:
+## Descripción
 
 ### Descripción general
 
@@ -38,4 +38,4 @@ Esta versión, se tratará como el primer gran hito, produciendo asi el MVP de e
 
 Aplicación móvil multiplataforma para Android e iOS que permite crear sonidos a partir de los movimientos del smartphone. 
 
-## Referencias:
+## Referencias
