@@ -26,11 +26,23 @@ Entonces pensamos, ¿por qué no jugar nosotros con la música y hacerla nuestra
 FeelMusic es una forma perfecta de adentrarte en el mundo de  la música y ser tú mismo, con el movimiento de tu cuerpo, el compositor de tus propias canciones. Esta app móvil es la mejor manera de divertirse mientras creamos nuestras melodías simplemente con un dispositivo móvil, pasión e imaginación. ¡Así que empieza a jugar y siente la música como nunca antes lo habías hecho!
 
 ### Descripción específica
+
 El objetivo del proyecto es planificar, prototipar, diseñar e implementar la aplicación móvil encargada de producir sonidos en base al movimiento del dispositivo móvil.
 
 Para ello, la aplicación creará una retícula musical virtual, dividiendo el área alrededor del usuario en distintas celdas, mapeando en cada una de ellas un instrumento musical.
 
 Cuando el usuario realice un movimiento con su smartphone, utilizando la información que generan los sensores del dispositivo móvil, se detectará el tipo de movimiento y la posición actual sobre la retícula virtual, reproduciendo el sonido correspondiente.
+
+El MVP de la aplicación se basará en un prototipo con una retícula musical de cuatro posiciones, con la que se harán pruebas de concepto y rendimiento para evaluar el funcionamiento de la app, tanto en el procesado de datos como en la gestión de los sonidos,  en distintos dispositivos. Según los resultados obtenidos, se podría valorar la utilización de una segunda app en un dispositivo con mayor capacidad de cómputo, encargado del procesamiento de los datos y la gestión multimedia.
+
+Un vez desarrollado el MVP, se evaluarán los siguientes pasos y mejoras a seguir en la aplicación. Algunas de ellas, podrían ser:
+
+* Diseño de la interfaz
+* Creación de retículas más complejas
+* Customización de los sonidos asociados a los lugares de la retícula
+* Inclusión de sonidos personalizados y propios del usuario en la retícula, mediante grabación de audio o adición de pista de audio
+* Creación de una segunda aplicación para añadir características más complejas como modificar los sonidos en tiempo real
+* Utilización de gestos para hacer diferentes acciones sobre una misma posición de la retícula y, por lo tanto, sobre un mismo sonido. Por ejemplo, al girar el móvil a izquierda o derecha, disminuir o aumentar el tempo del sonido, respectivamente.
 
 ### Tecnologías
 
