@@ -2,7 +2,7 @@
 
 ## Equipo
 
-El equipo encargado del desarrollo de FeelMusic es el >Grupo 2>  y está formado por:
+El equipo encargado del desarrollo de FeelMusic es el _**Grupo 2**_ y está formado por:
 
 * Juan Manuel Carrera
 * José Miguel Sarasola
@@ -51,3 +51,7 @@ En el apartado de tecnologías, crearemos la aplicación móvil, para Android e 
 En caso de obtener un rendimiento bajo o, llegados a cierto punto, querer añadir funcionalidad más compleja, que requiera de una mayor capacidad de cómputo, se plantea la opción de utilizar **Node.js** para crear una aplicación en un dispositivo con las características necesarias, que hará las veces de servidor y gestor de música, recibiendo y procesando los datos de los sensores del dispositivo móvil.
 
 ## Referencias
+
+* Recursos musicales:
+    * [Sample swap](http://sampleswap.org/)
+    * [dl-sounds](https://www.dl-sounds.com/)
