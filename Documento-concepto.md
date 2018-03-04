@@ -33,7 +33,7 @@ Para ello, la aplicación creará una retícula musical virtual, dividiendo el �
 
 Cuando el usuario realice un movimiento con su smartphone, utilizando la información que generan los sensores del dispositivo móvil, se detectará el tipo de movimiento y la posición actual sobre la retícula virtual, reproduciendo el sonido correspondiente.
 
-El MVP de la aplicación se basará en un prototipo con una retícula musical de cuatro posiciones, con la que se harán pruebas de concepto y rendimiento para evaluar el funcionamiento de la app, tanto en el procesado de datos como en la gestión de los sonidos,  en distintos dispositivos. Según los resultados obtenidos, se podría valorar la utilización de una segunda app en un dispositivo con mayor capacidad de cómputo, encargado del procesamiento de los datos y la gestión multimedia.
+El MVP de la aplicación se basará en un prototipo con una retícula musical de cuatro posiciones, con la que se harán pruebas de concepto y rendimiento para evaluar el funcionamiento de la app, tanto en el procesado de datos como en la gestión de los sonidos,  en distintos dispositivos. Según los resultados obtenidos, se podría valorar la utilización de una segunda app en un dispositivo con mayor capacidad de cómputo, que sería el encargado del procesamiento de los datos y la gestión multimedia.
 
 Un vez desarrollado el MVP, se evaluarán los siguientes pasos y mejoras a seguir en la aplicación. Algunas de ellas podrían ser:
 
