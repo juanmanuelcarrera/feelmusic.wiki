@@ -11,7 +11,7 @@ El equipo encargado del desarrollo de FeelMusic es el _**Grupo 2**_ formado por:
 
 
 ## Motivación
-¿A quién no le gusta la música?  A todo el mundo, en mayor o menor medida, ya sea un género u otro: jazz, pop, rap, hip hop, rock, soul…; nos gusta la música. Es más, aunque tengamos ciertas preferencias, en lo que a gustos musicales se refiere, es muy probable que en más de una ocasión nos hayamos sentido atraídos por ritmos desconocidos, que nunca antes habíamos escuchado.
+¿A quién no le gusta la música?  A todo el mundo, en mayor o menor medida, ya sea un género u otro: _jazz, pop, rap, hip hop, rock, soul…_; nos gusta la música. Es más, aunque tengamos ciertas preferencias, en lo que a gustos musicales se refiere, es muy probable que en más de una ocasión nos hayamos sentido atraídos por ritmos desconocidos, que nunca antes habíamos escuchado.
 
 A quién no le ha pasado alguna vez, que con escuchar un par de notas musicales, haya sido capaz de recordar situaciones pasadas olvidadas. Situaciones capaces de sacar una sonrisa o evocar un recuerdo tan triste, que te remueva por dentro y te acongoje. Ambos recuerdos son muy diferentes, pero tienen algo en común, son capaces de emocionarte. La música, es capaz de jugar con tus emociones. Este es el poder de la música.
 
