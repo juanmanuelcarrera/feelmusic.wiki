@@ -37,11 +37,11 @@ El MVP de la aplicación se basará en un prototipo con una retícula musical de
 
 Un vez desarrollado el MVP, se evaluarán los siguientes pasos y mejoras a seguir en la aplicación. Algunas de ellas podrían ser:
 
-* Diseño de la interfaz
-* Creación de retículas más complejas
-* Customización de los sonidos asociados a los lugares de la retícula
-* Inclusión de sonidos personalizados y propios del usuario en la retícula, mediante grabación de audio o adición de pista de audio
-* Creación de una segunda aplicación para añadir características más complejas como modificar los sonidos en tiempo real
+* Diseño de la interfaz.
+* Creación de retículas más complejas.
+* Customización de los sonidos asociados a los lugares de la retícula.
+* Inclusión de sonidos personalizados y propios del usuario en la retícula, mediante grabación de audio o adición de pista de audio.
+* Creación de una segunda aplicación para añadir características más complejas como modificar los sonidos en tiempo real.
 * Utilización de gestos para hacer diferentes acciones sobre una misma posición de la retícula y, por lo tanto, sobre un mismo sonido. Por ejemplo, al girar el móvil a izquierda o derecha, disminuir o aumentar el tempo del sonido, respectivamente.
 
 ### Tecnologías
@@ -53,5 +53,14 @@ En caso de obtener un rendimiento bajo o, llegados a cierto punto, querer añadi
 ## Referencias
 
 * Recursos musicales:
-    * [Sample swap](http://sampleswap.org/)
-    * [dl-sounds](https://www.dl-sounds.com/)
+    * [SampleSwap](http://sampleswap.org/)
+    * [DL SOUNDS](https://www.dl-sounds.com/)
+
+* Usos similares y motivacionales:
+    * [Wikipedia - Theremín](https://es.wikipedia.org/wiki/Therem%C3%ADn)
+    * [GyroSynth](https://itunes.apple.com/us/app/gyrosynth/id386527164?mt=8)
+
+* Procesamiento de datos del giroscopio:
+    * [Detección de movimientos de cabeza utilizando acelerómetro y giroscopio, mediante índice de correlación de Pearson, David Octavio Roa Rico, 2016](http://bit.ly/2FbGgTn)
+    * [Acelerómetro, José Francisco Bravo Sánchez y Pedro Fernández Bosch, 2015](http://bit.ly/2oJPdgs)
+
