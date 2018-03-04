@@ -1,8 +1,8 @@
 # Feel Music
 
-## Grupo 2
+## Equipo
 
-## Participantes
+El equipo encargado del desarrollo de FeelMusic es el “Grupo 2” y está formado por:
 
 * Juan Manuel Carrera
 * José Miguel Sarasola
