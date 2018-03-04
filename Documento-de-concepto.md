@@ -55,6 +55,7 @@ En caso de obtener un rendimiento bajo o, llegados a cierto punto, querer añadi
 * Recursos musicales:
     * [SampleSwap](http://sampleswap.org/)
     * [DL SOUNDS](https://www.dl-sounds.com/)
+    * [musicradar](https://www.musicradar.com/news/tech/free-music-samples-download-loops-hits-and-multis-627820)
 
 * Usos similares y motivacionales:
     * [Wikipedia - Theremín](https://es.wikipedia.org/wiki/Therem%C3%ADn)
