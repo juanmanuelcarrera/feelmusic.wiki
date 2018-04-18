@@ -3,3 +3,4 @@ Sonidos soportados:
 - [X] wav
 - [ ] acc
 - [ ] wma 
+
