@@ -3,3 +3,7 @@
 * https://www.jamendo.com/
 * http://www.mobygratis.com/catalog
 * https://www.thewatmag.com/herramientas/13-bancos-de-musica-que-se-pueden-usar-gratis-para-editar-tus-videos?utm_source=genbeta&utm_medium=network&utm_campaign=repost
+* http://www.freesfx.co.uk/soundeffects/instruments
+* http://www.audiomicro.com/
+* https://blog.landr.com/6-free-sample-packs-every-producer-needs/
+* https://www.musicradar.com/news/tech/free-music-samples-download-loops-hits-and-multis-627820
