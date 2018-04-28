@@ -42,7 +42,7 @@ Un vez desarrollado el MVP, se evaluarán los siguientes pasos y mejoras a segui
 * Creación de una segunda aplicación para añadir características más complejas como modificar los sonidos en tiempo real.
 * Utilización de gestos para hacer diferentes acciones sobre una misma posición de la retícula y, por lo tanto, sobre un mismo sonido. Por ejemplo, al girar el móvil a izquierda o derecha, disminuir o aumentar el tempo del sonido, respectivamente.
 
-### Tecnologías
+## Tecnologías
 
 En el apartado de tecnologías, crearemos la aplicación móvil, para Android e iOS, empleando React Native. **React Native** es un framework desarrollado por Facebook, que nos va a permitir crear una aplicación móvil nativa utilizando JavaScript y React y, hacer uso de componentes y hardware nativo del dispositivo como los sensores o sistema de audio.
 
