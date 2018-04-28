@@ -14,6 +14,36 @@ El funcionamiento de Gitflow es el siguiente:
  * Una vez finalizada la revisión, se fusiona `hotfix` en `develop` y `master`.
 ----------
 ![Gitflow](https://www.atlassian.com/dam/jcr:61ccc620-5249-4338-be66-94d563f2843c/05%20(2).svg)
+----------
+
+### Master y Develop
+
+El flujo de trabajo está basado en la utilización de dos ramas, que podríamos considerar como principales, `master` y `develop`, en lugar de una única de `master`.
+La rama `master` almacena un historial de las releases publicadas, añadiendo una etiqueta por cada una de ellas. La rama `develop` almacena el historial completo de todos los cambios producidos en el proyecto, aquí se van incluyendo las nuevas `features` añadidas.
+
+### Feature
+
+Las ramas de `features` contienen nuevas características a incluir en la aplicación. Las ramas de `features`, normalmente, se generan desde la última versión de la rama de `develop`, aunque, si fuese necesario, se podría generar desde una versión anterior de `develop`.
+
+``` Shell
+git checkout develop
+git checkout -b feature_branch
+```
+
+Una vez finalizada la característica a implementar, se solicitará un `pull request` para que puede ser incluida en la rama `develop`.
+
+### Release
+
+Una vez que la rama `develop` ha incluido las características de la versión en curso, se crea una rama de `release`, a partir de `develop`. Al crear esta rama de `release`, se inicia el desarrollo de la siguiente versión, por lo que, únicamente, se podrá añadir documentación, corregir errores o realizar alguna tarea relativa a la `release`, pero **nunca se podrá añadir una nueva característica**. En este caso, habría que generar una nueva `release`.
+Una vez que la `release` está lista, se fusiona al rama en `master` y generamos una etiqueta con el número de versión. Además, debe fusionarse de nuevo en `develop`, que puede haber avanzado mientras se terminaba la `release`.
+
+La utilización de está rama de `release` hace posible que se puedan seguir incluyendo características en el proyecto, mientras se termina de completar y revisar la `release`, lo que facilita el trabajo de varios equipos en diferentes releases.
+
+### Proceso
+
+Para implementar una nueva feature, hacer un branch de la rama develop y una vez teminada crear un pull-request a la rama develop.
+Las ramas de release y master, serán únicamente por LOS ADMINISTRADORES.
+
 
 ## Etiquetas
 
