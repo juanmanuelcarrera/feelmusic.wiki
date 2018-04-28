@@ -8,7 +8,7 @@ hola <span style="color:red">red</span>
 
 - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `#f03c15`
 
-[test](http://placehold.jp/250x50.png?text=hola)
+- ![test](http://placehold.jp/250x50.png?text=hola)
 
 
 
