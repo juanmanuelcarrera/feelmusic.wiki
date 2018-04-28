@@ -1,4 +1,4 @@
-# Guía de estilo las etiquetas
+En este apartado se describen las instrucciones a aplicar en el desarrollo del proyecto, y el flujo de trabajo de a seguir para incluir nuevas características.
 
 ## Etiquetas
 
@@ -40,7 +40,7 @@ Especifican issues para los que no se tiene suficiente información. Requieren e
 
 Issues que se han solucionado, no aplican o han quedado fuera del alcance de la aplicación, no es necesario realizar acciones sobre ellos, pero se mantienen en la planificación como desestimados.
 
-## Creación de etiquetas
+### Creación de etiquetas
 
 Cuando una nueva etiqueta sea necesaria:
 * Si el tema se encuentra definido, añadir la etiqueta con una autodescripción en el campo descripción de la misma. 
