@@ -35,9 +35,19 @@ Una vez finalizada la característica a implementar, se solicitará un `pull req
 ### Release
 
 Una vez que la rama `develop` ha incluido las características de la versión en curso, se crea una rama de `release`, a partir de `develop`. Al crear esta rama de `release`, se inicia el desarrollo de la siguiente versión, por lo que, únicamente, se podrá añadir documentación, corregir errores o realizar alguna tarea relativa a la `release`, pero **nunca se podrá añadir una nueva característica**. En este caso, habría que generar una nueva `release`.
-Una vez que la `release` está lista, se fusiona al rama en `master` y generamos una etiqueta con el número de versión. Además, debe fusionarse de nuevo en `develop`, que puede haber avanzado mientras se terminaba la `release`.
+
+Una vez que la `release` esté lista, se fusiona la rama en `master`, generando una etiqueta con el número de versión; se fusiona en `develop`, que puede haber avanzado mientras se terminaba la `release`, y se elimina la rama de `release`.
 
 La utilización de está rama de `release` hace posible que se puedan seguir incluyendo características en el proyecto, mientras se termina de completar y revisar la `release`, lo que facilita el trabajo de varios equipos en diferentes releases.
+
+### Hotfix
+
+Las ramas de `hotfix` se utilizan para poder corregir rápidamente errores en producción. El funcionamiento de las ramas de `hotfix` es muy parecido a las de `release`, una vez terminada la corrección, hay que fusionar la rama tanto en `master`, con un tag actualizado de la versión, como en `develop` (o en la rama de la versión actual, en caso de estar activa).
+
+Las ramas de mantenimiento o "hotfix" se utilizan para parchear rápidamente los lanzamientos de producción. Las ramas de Hotfix son muy parecidas a las ramas de versiones y a las ramas de funciones, excepto que están basadas en master en lugar de en develop. Esta es la única rama que debe bifurcarse directamente del maestro. Tan pronto como se complete la corrección, debe fusionarse tanto en master como en develop (o en la rama de la versión actual), y el master debe estar etiquetado con un número de versión actualizado.
+
+Disponer de una línea de desarrollo dedicada a la corrección de errores permite a su equipo abordar los problemas sin interrumpir el resto del flujo de trabajo ni esperar al siguiente ciclo de lanzamiento. Puede pensar en ramas de mantenimiento como ramas de liberación ad hoc que trabajan directamente con el maestro. Se puede crear una rama de hotfix utilizando los siguientes métodos:
+
 
 ### Proceso
 
