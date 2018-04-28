@@ -10,4 +10,10 @@
 
 ## Librerías
 
+### Sonido
+
+### Compass
+
+### Giroscopio y acelerómetro
+
 ## Gestos
