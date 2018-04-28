@@ -1,5 +1,3 @@
-# Feel Music
-
 ## Equipo
 
 El equipo encargado del desarrollo de FeelMusic es el _**Grupo 2**_, formado por:
