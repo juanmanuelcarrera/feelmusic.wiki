@@ -13,4 +13,4 @@
 ### Etiquetas
 https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/
 http://placehold.jp/en.html#advanced-tab
-
+https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
