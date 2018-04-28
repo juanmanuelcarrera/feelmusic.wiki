@@ -25,6 +25,8 @@ La rama `master` almacena un historial de las releases publicadas, añadiendo un
 
 Las ramas de `features` contienen nuevas características a incluir en la aplicación. Las ramas de `features`, normalmente, se generan desde la última versión de la rama de `develop`, aunque, si fuese necesario, se podría generar desde una versión anterior de `develop`.
 
+Cada `feature` está asociada a un issue abierto, luego cuando generamos una feature el nombre es `feature-[id-issue]`.
+
 ``` Shell
 git checkout develop
 git checkout -b feature_branch
