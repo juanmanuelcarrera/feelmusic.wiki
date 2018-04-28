@@ -7,3 +7,8 @@
 * http://www.audiomicro.com/
 * https://blog.landr.com/6-free-sample-packs-every-producer-needs/
 * https://www.musicradar.com/news/tech/free-music-samples-download-loops-hits-and-multis-627820
+
+# Referencias
+
+### Etiquetas
+https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/
