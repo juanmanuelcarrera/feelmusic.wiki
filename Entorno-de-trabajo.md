@@ -12,7 +12,7 @@ El funcionamiento de Gitflow es el siguiente:
  * Cuando la rama de `release` está terminada se fusiona en `develop` y `master`.
  * Si se detecta un problema en `master` se crea una rama de `hotfix` desde el `master`.
  * Una vez finalizada la revisión, se fusiona `hotfix` en `develop` y `master`.
-
+----------
 ![Gitflow](https://www.atlassian.com/dam/jcr:61ccc620-5249-4338-be66-94d563f2843c/05%20(2).svg)
 
 ## Etiquetas
