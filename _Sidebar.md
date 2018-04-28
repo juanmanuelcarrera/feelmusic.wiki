@@ -3,7 +3,5 @@
   * [Equipo](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#equipo)
   * [Motivación](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#motivación)
   * [Descripción](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#descripción)
-    * [Descripción general](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#descripción-general)
-    * [Descripción específica](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#descripción-específica)
   * [Tecnologías](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#tecnologías)
   * [Referencias](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#referencias)
