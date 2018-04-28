@@ -11,4 +11,6 @@
   * [Frameworks](https://github.com/juanmanuelcarrera/feelmusic/wiki/Características-técnicas#frameworks)
   * [Librerías](https://github.com/juanmanuelcarrera/feelmusic/wiki/Características-técnicas#librerías)
 * [Entorno de trabajo](https://github.com/juanmanuelcarrera/feelmusic/wiki/Entorno-de-trabajo)
+  * [Git workflow](https://github.com/juanmanuelcarrera/feelmusic/wiki/Entorno-de-trabajo#git-workflow)
+  * [Etiquetas](https://github.com/juanmanuelcarrera/feelmusic/wiki/Entorno-de-trabajo#etiquetas)
 
