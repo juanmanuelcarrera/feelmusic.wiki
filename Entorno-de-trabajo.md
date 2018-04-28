@@ -1,5 +1,20 @@
 En este apartado se describen las instrucciones a aplicar en el desarrollo del proyecto, y el flujo de trabajo de a seguir para incluir nuevas características.
 
+## Git workflow
+
+El flujo de trabajo utilizado en el desarrollo del proyecto está basado en **Gitflow**. Este workflow nos permite un alto seguimiento de las características de nuestra aplicación, diferenciando el estado o fase en el que se encuentra cada una de ellas; y un muy buen control del versionado de las releases, permitiendo la inclusión de hotfixes para la resolución rápida de problemas en alguna release.
+
+El funcionamiento de Gitflow es el siguiente:
+ * Se crea una rama de `develop` a partir de `master`.
+ * Las ramas de `release` se crean partir de una rama de `develop`.
+ * Las ramas de `features` se crean a partir de la rama de `develop`.
+ * Cuando una `feature` se completa se realiza un `pull request` a rama de `develop`.
+ * Cuando la rama de `release` está terminada se fusiona en `develop` y `master`.
+ * Si se detecta un problema en `master` se crea una rama de `hotfix` desde el `master`.
+ * Una vez finalizada la revisión, se fusiona `hotfix` en `develop` y `master`.
+
+![Gitflow](https://www.atlassian.com/dam/jcr:61ccc620-5249-4338-be66-94d563f2843c/05%20(2).svg | width=48)
+
 ## Etiquetas
 
 Las etiquetas están agrupadas por temas y diferenciadas por colores. Esto facilita la asociación de issues por temática, simplemente, relacionando issues con etiquetas del mismo color, sin entrar en detalle en el contenido de la etiqueta.
