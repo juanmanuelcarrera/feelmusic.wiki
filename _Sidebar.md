@@ -5,4 +5,10 @@
   * [Descripción](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#descripción)
   * [Tecnologías](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#tecnologías)
   * [Referencias](https://github.com/juanmanuelcarrera/feelmusic/wiki/FeelMusic#referencias)
+* [Características técnicas](https://github.com/juanmanuelcarrera/feelmusic/wiki/Características-técnicas)
+  * [Arquitectura](https://github.com/juanmanuelcarrera/feelmusic/wiki/Características-técnicas#arquitectura)
+  * [Lenguajes](https://github.com/juanmanuelcarrera/feelmusic/wiki/Características-técnicas#lenguajes)
+  * [Frameworks](https://github.com/juanmanuelcarrera/feelmusic/wiki/Características-técnicas#frameworks)
+  * [Librerías](https://github.com/juanmanuelcarrera/feelmusic/wiki/Características-técnicas#librerías)
 * [Entorno de trabajo](https://github.com/juanmanuelcarrera/feelmusic/wiki/Entorno-de-trabajo)
+
