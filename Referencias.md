@@ -12,3 +12,5 @@
 
 ### Etiquetas
 https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/
+http://placehold.jp/en.html#advanced-tab
+
