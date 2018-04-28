@@ -4,6 +4,8 @@
 
 ### Redux
 
-## Framework
+## Lenguajes
+
+## Frameworks
 
 ## Librerías
