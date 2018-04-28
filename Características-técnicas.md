@@ -1,9 +1,9 @@
-# Arquitectura
+## Arquitectura
 
-## Flux
+### Flux
 
-## Redux
+### Redux
 
-# Framework
+## Framework
 
-# Librerías
+## Librerías
