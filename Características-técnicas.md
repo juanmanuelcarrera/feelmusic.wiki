@@ -21,4 +21,6 @@ Para la brújula, se ha utilizado la librería [RNSimpleCompass](https://github.
 
 ### Giroscopio y acelerómetro
 
+Para obtener los datos de los moivimentos del teléfono y mapearlos para reproducir un sonido utilizamos [RNSensor](https://github.com/react-native-sensors/react-native-sensors), la cuál permite recoger los datos del acelerómetro y del giroscópio, aunque para la aplicación solo hemos necesitado los datos del acelerómetro.
+
 ## Gestos
