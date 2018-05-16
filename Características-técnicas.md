@@ -17,10 +17,8 @@ El framework base sobre el que trabajamos es React Native, un framework de desar
 
 ### Brújula
 
-Para la brújula, se ha utilizado la librería [RNSimpleCompass](https://github.com/vnil/react-native-simple-compass), para su uso, se utiliza la única función implementada que permite recibir en grados (De 0 a 360) la situación actual. El dato se actualiza según el umbral mínimo de grados que se escoja para refrescar el valor. Es la única librería de React native que permite el acceso a la brújula
-
-### Giroscopio y acelerómetro
-
-Para obtener los datos de los moivimentos del teléfono y mapearlos para reproducir un sonido utilizamos [RNSensor](https://github.com/react-native-sensors/react-native-sensors), la cuál permite recoger los datos del acelerómetro y del giroscópio, aunque para la aplicación solo hemos necesitado los datos del acelerómetro.
+Para la brújula, se ha utilizado la librería [RNSimpleCompass](https://github.com/vnil/react-native-simple-compass), para su uso, se utiliza la única función implementada que permite recibir en grados (De 0 a 360) la situación actual. El dato se actualiza según el umbral mínimo de grados que se escoja para refrescar el valor. Es la única librería de React native que permite el acceso a la brújula.
 
 ## Gestos
+
+Para obtener los datos de los moivimentos del teléfono y mapearlos para reproducir un sonido utilizamos [RNSensor](https://github.com/react-native-sensors/react-native-sensors), la cuál permite recoger los datos del acelerómetro y del giroscópio, aunque para la aplicación solo hemos necesitado los datos del acelerómetro.
