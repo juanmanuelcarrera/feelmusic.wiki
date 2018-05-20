@@ -54,7 +54,7 @@ Disponer de una línea de desarrollo dedicada a la corrección de errores permit
 ### Proceso
 
 Para implementar una nueva feature, hacer un branch de la rama develop y una vez teminada crear un pull-request a la rama develop.
-Las ramas de release y master, serán únicamente por LOS ADMINISTRADORES.
+Las ramas de release y master, serán aprobadas únicamente por LOS ADMINISTRADORES.
 
 
 ## Etiquetas
