@@ -15,6 +15,8 @@ El framework base sobre el que trabajamos es React Native, un framework de desar
 
 ### Sonido
 
+Para poder reproducir sonidos, utilizamos la librería de [React Native Sound](https://github.com/zmxv/react-native-sound), una librería que permite trabajar contra ficheros de audio de forma nativa en ambas plataformas. Las funcionalidades que incluye no son compatible al 100% entre todas las plataformas, pero si lo es para lo que se requiere por parte del proyecto, y nos permite jugar con la reproducción de sonidos para lo que queremos.
+
 ### Brújula
 
 Para la brújula, se ha utilizado la librería [RNSimpleCompass](https://github.com/vnil/react-native-simple-compass), para su uso, se utiliza la única función implementada que permite recibir en grados (De 0 a 360) la situación actual. El dato se actualiza según el umbral mínimo de grados que se escoja para refrescar el valor. Es la única librería de React native que permite el acceso a la brújula.
