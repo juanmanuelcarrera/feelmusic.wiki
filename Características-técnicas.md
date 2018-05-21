@@ -27,4 +27,4 @@ Para obtener los datos de los moivimentos del teléfono y mapearlos para reprodu
 
 ## Layout
 
-Para poder organizar un poco la vista, dado que React Ntive no admite las clásicas etiquetas de HTMl. Para poder trabajar de forma similar a una tabla, hemos utilizado [React native Easy Grid](https://github.com/GeekyAnts/react-native-easy-grid). Que permite separar los elementos en un Grid
+Para poder organizar un poco la vista, dado que React Ntive no admite las clásicas etiquetas de HTMl. Para poder trabajar de forma similar a una tabla, hemos utilizado [React Native Easy Grid](https://github.com/GeekyAnts/react-native-easy-grid). Que permite separar los elementos en un Grid
