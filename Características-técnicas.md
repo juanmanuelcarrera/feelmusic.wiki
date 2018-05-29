@@ -1,10 +1,30 @@
 ## Arquitectura
 
 ### Flux
-Es una arquitectura para el manejo y el flujo de los datos en una aplicación web, particularmente en el Front-End. Fue ideada por Facebook y vendría a sustituir el patrón MVC.
+Es una patrón de aquitectura para el manejo y el flujo de los datos y el estado en una aplicación web, particularmente en el Front-End. Fue ideada por Facebook y vendría a sustituir el patrón MVC.
 
+Estos son los actores de una arquitectura o diseño con "Flux":
+* Vista: Son los componentes web, en nuestro caso construidos nativamente con React Naitve. Es ella la que envía las acciones al Dispatcher.
+* Store: Se podría decir que sustituye al modelo de aplicación de un MVC. Guarda los datos y el estado de la aplicación. Flux permite que haya varios. En "store" no hay métodos para modificar los datos ya que esto se hace desde el "Dispacther" o por medio de acciones.
+* Acciones: Son objetos JavaScript. LLevan asociada una intención la cual puede tener asociado un estado y unos datos.
+* Dispatcher: Es la encargada de enviar las acciones al "Store". Hace de mediador entre las "Acciones" y el "Store"
+
+El flujo se resume en que es unidireccional, los datos viajan de la vista a un "Store" por medio de acciones, y una vez alli se actualiza la vista con los cambios. 
+
+    1.-La vista, mediante un evento envía una acción con la intención de realizar un cambio en el estado
+    2.-La acción contiene el tipo y los datos (si los hubiere) y es enviada al dispatcher.
+    3.-El dispatcher propaga la acción al Store y se procesa en orden de llegada.
+    4.-El Store recibe la acción y dependiendo del tipo recibido, actualiza el estado y notifica a las vistas de ese cambio.
+    5.-La vista recibe la notificación y se actualiza con los cambios.
 
 ### Redux
+
+Aunque existen varias formas de implementar "Flux" esta es la mas utilizada siendo ya casi un estándar. Pertenece a React. Es una librería pequeña de unos 2kb de tamaño. Ya que es únicamente JavaScript es independiente del framework o librerias que se utilicen para el desarrollo. Aunque "Flux"permite el uso de varios "Stores" "Redux" lo simplifica a uno solo.
+ 
+* Reducers: Son las funciones encargadas de realizar los cambios en el Store. Ante los mismos datos de entrada estas funcines devuelven siempre el mismo resultado permitiendo encontrar los errores mas fácilmente. Los estados no se modifican si no que se crea una nueva copia a partir del anterior.
+
+ Como sólo se tiene un "Store" la librería permite crear y combinar varios "reducers" pudiendo modularizar la aplicacion facilmente. Cada "reducer" se dedicara a un estado o a un conjunto de datos diferentes.
+
 
 ## Lenguajes
 * JSX: Un lenguaje que acompaña a React, el cual es un lenguaje que permite fácilmente conectar la lógica de la aplicación con los elementos que se muestran en la vista en tiempo real.
