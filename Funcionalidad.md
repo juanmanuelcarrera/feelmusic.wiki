@@ -1,4 +1,4 @@
-Feelmusic permite al usuario poder generar sonidos mediante el movimiento del smartphone. Estos movimiento se han mapeado generando gestos que permiten usar las librerías para generar un tipo u otro de sonido. La combinación de estos gestos para generar una melodía al gusto depende del usuario.
+Feelmusic permite al usuario poder generar sonidos mediante el movimiento del smartphone. Estos movimiento se han mapeado generando gestos que permiten usar las librerías para generar un tipo u otro de sonido. La combinación de estos gestos para generar una melodía al gusto depende del usuario. También ofrece la posibilidad de utilizar sonidos personales que no incluye la aplicación a priori. Mediante una libreria permite grabar y utilizar estos sonidos.
 
 ## Gestos
 
@@ -6,4 +6,22 @@ Feelmusic permite al usuario poder generar sonidos mediante el movimiento del sm
 
 * **Simple:** Con este gesto se consigue generar un sonido simple. Para realizarlo, una vez el gesto de inclinación horizontal, se inclina, esta vez de forma lateral, el smartphone hacia la derecha, de forma que quede la pantalla mirando hacia la derecha. Si se mantiene el gesto, el sonido seguirá sonando hasta volver a la posición horizontal.
 
-* **Bucle:** Este gesto permite generar de forma constante el sonido en cuestión, lo que permite dejar un sonido como base para utilizar otros. Para realizarlo, desde el gesto de inclinación horizontal, hay que inclinar el smartphone hacia la izquierda, dejando la pantalla del mismo mirando a la izquierda, y seguidamente volver a la inclinación horizontal rápidamente. Esto deja el sonido en bucle, para hacer que deje de sonar, hay que hacer el mismo gesto pero dejándolo un poco más, consiguiendo que un mismo gesto active y desactive el sonido en bucle.
+* **Bucle:** Este gesto permite generar de forma constante el sonido en cuestión, lo que permite dejar un sonido como base para utilizar otros. Para realizarlo, desde el gesto de inclinación horizontal, hay que inclinar el smartphone hacia la izquierda, dejando la pantalla del mismo mirando a la izquierda, y seguidamente volver a la inclinación horizontal rápidamente. Esto deja el sonido en bucle, para hacer que deje de sonar, hay que hacer el mismo gesto pero dejándolo un poco más, consiguiendo que un mismo gesto active y desactive el sonido en bucle. La aplicación dispone de 4 retículas con 4 secciones cada una. En cada sección puede haber un sonido diferente.
+
+## Botones:
+### Personalizar sonidos:
+
+* **Record:** Esta botón permite grabar un sonido. Una vez pulsado el teléfono comienza a grabar.
+
+* **Stop:** Este botón se debe pulsar cuando el usuario desea parar de grabar.
+
+* **Play:** Permite al usuario escuchar el sonido que acaba de grabar para ver si a quedado como él quiere.
+
+* **UseR1/UseR2:** Añade el sonido grabado a una sección de la retícula para poder utilizarlo mediante el uso de gestos. R1 y R2 añaden el sonido a las secciones superiores izquierda y derecha respectivamente de la primera retícula.
+
+### Cambio de retícula:
+* **One/Two/Three/Four:** Cada botón lleva a una retícula diferente. 
+
+
+
+
