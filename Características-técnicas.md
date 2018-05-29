@@ -1,6 +1,8 @@
 ## Arquitectura
 
 ### Flux
+Es una arquitectura para el manejo y el flujo de los datos en una aplicación web, particularmente en el Front-End. Fue ideada por Facebook y vendría a sustituir el patrón MVC.
+
 
 ### Redux
 
