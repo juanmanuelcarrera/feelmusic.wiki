@@ -25,6 +25,10 @@ Para la brújula, se ha utilizado la librería [RNSimpleCompass](https://github.
 
 Para obtener los datos de los moivimentos del teléfono y mapearlos para reproducir un sonido utilizamos [RNSensor](https://github.com/react-native-sensors/react-native-sensors), la cuál permite recoger los datos del acelerómetro y del giroscópio, aunque para la aplicación solo hemos necesitado los datos del acelerómetro.
 
+## Grabación:
+Para la grabación se utilizan dos librearias de react-native-audio [AudioRecorder] y [AudioUtils], y ota de react-native[PermissionAndroid] que se utiliza en Android para que el usuario autorice el uso del micro. (https://github.com/jsierles/react-native-audio).
+
+
 ## Layout
 
 Para poder organizar un poco la vista, dado que React Ntive no admite las clásicas etiquetas de HTMl. Para poder trabajar de forma similar a una tabla, hemos utilizado [React Native Easy Grid](https://github.com/GeekyAnts/react-native-easy-grid). Que permite separar los elementos en un Grid
