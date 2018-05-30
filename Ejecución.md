@@ -9,7 +9,7 @@ A continuación, tenemos que bajarnos el proyecto en nuestro dispositivo y compi
 3. Ejecutamos los pasos de configuración listados en la web de [React Native](https://facebook.github.io/react-native/docs/getting-started.html), exceptuando el paso "Creating a new application".
 4. Ejecutamos el comando `npm install`.
 5. Para ejecutar en un simulador de iOS:
-  5.1. Ejecutamos `react-native run-ios`
+ 5.1. Ejecutamos `react-native run-ios`
 6. Para ejecutar en un dispositivo:
   6.1. Abrimos la carpeta `ios` dentro del proyecto y abrimos el archivo `feelmusic.xcodeproj` con Xcode.
   6.2. En la esquina superior izquierda seleccionamos nuestro dispositivo.
