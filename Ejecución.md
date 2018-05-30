@@ -21,6 +21,11 @@ Si se quiere compilar igualmente, realizar el siguiente procedimiento
 
 
 ## iOS
+### Requisitos para compilación
+* Mac OS 10.13.4
+* iOS 11.4 SDK
+* Xcode 9.4
+
 La app en iOS no se ha podido compilar para producción, puesto que es necesario una cuenta de desarrollador de iOS. Para ejecutar al app en un dispositivo iOS, necesitamos un dispositivo con MacOS, para poder instalar Xcode y los SDK's de iOS.
 
 A continuación, tenemos que bajarnos el proyecto en nuestro dispositivo y compilarlo nosotros mismos con los siguientes pasos:
