@@ -48,18 +48,3 @@ En el apartado de tecnologías, crearemos la aplicación móvil, para Android e 
 
 En caso de obtener un rendimiento bajo o, llegados a cierto punto, querer añadir funcionalidad más compleja, que requiera de una mayor capacidad de cómputo, se plantea la opción de utilizar **Node.js** para crear una aplicación en un dispositivo con las características necesarias, que hará las veces de servidor y gestor de música, recibiendo y procesando los datos de los sensores del dispositivo móvil.
 
-## Referencias
-
-* Recursos musicales:
-    * [SampleSwap](http://sampleswap.org/)
-    * [DL SOUNDS](https://www.dl-sounds.com/)
-    * [musicradar](https://www.musicradar.com/news/tech/free-music-samples-download-loops-hits-and-multis-627820)
-
-* Usos similares y motivaciones:
-    * [Wikipedia - Theremín](https://es.wikipedia.org/wiki/Therem%C3%ADn)
-    * [GyroSynth](https://itunes.apple.com/us/app/gyrosynth/id386527164?mt=8)
-
-* Procesamiento de datos del giroscopio:
-    * [Detección de movimientos de cabeza utilizando acelerómetro y giroscopio, mediante índice de correlación de Pearson, David Octavio Roa Rico, 2016](http://bit.ly/2FbGgTn)
-    * [Acelerómetro, José Francisco Bravo Sánchez y Pedro Fernández Bosch, 2015](http://bit.ly/2oJPdgs)
-
