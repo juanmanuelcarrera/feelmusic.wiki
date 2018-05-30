@@ -14,4 +14,5 @@
 * [Entorno de trabajo](https://github.com/juanmanuelcarrera/feelmusic/wiki/Entorno-de-trabajo)
   * [Git workflow](https://github.com/juanmanuelcarrera/feelmusic/wiki/Entorno-de-trabajo#git-workflow)
   * [Etiquetas](https://github.com/juanmanuelcarrera/feelmusic/wiki/Entorno-de-trabajo#etiquetas)
+* [Memoria] https://github.com/juanmanuelcarrera/feelmusic/wiki/Memoria
 * [Referencias](https://github.com/juanmanuelcarrera/feelmusic/wiki/Referencias)
