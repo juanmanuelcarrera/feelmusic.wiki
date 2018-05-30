@@ -13,7 +13,7 @@ El equipo encargado del desarrollo de FeelMusic es el _**Grupo 2**_, formado por
 
 A quién no le ha pasado alguna vez, que con escuchar un par de notas musicales, haya sido capaz de recordar situaciones pasadas olvidadas. Situaciones capaces de sacar una sonrisa o evocar un recuerdo tan triste, que te remueva por dentro y te acongoje. Ambos recuerdos son muy diferentes, pero tienen algo en común, son capaces de emocionarte. La música, es capaz de jugar con tus emociones. Este es el poder de la música.
 
-Entonces pensamos, ¿por qué no jugar nosotros con la música y hacerla nuestra?. Y, con esta premisa en mente, tuvimos claro nuestra parte multimedia a explotar, pero aún nos faltaba algo. Como ingenieros y tecnólogos, necesitábamos algo más que componer melodías desde la pantalla del ordenador, nos faltaba esa parte disruptora capaz de transformar una idea monótona y aburrida en un reto novedoso y divertido. De aquí surgió nuestra idea o, más bien, la pregunta que dio paso a nuestra motivación.
+Entonces pensamos, ¿por qué no jugar nosotros con la música y hacerla nuestra?. Y, con esta premisa en mente, tuvimos claro nuestra parte multimedia a explotar, pero aún nos faltaba algo. Como ingenieros y tecnólogos, necesitábamos algo más que componer melodías desde la pantalla del ordenador, nos faltaba esa parte disruptiva capaz de transformar una idea monótona y aburrida en un reto novedoso y divertido. De aquí surgió nuestra idea o, más bien, la pregunta que dio paso a nuestra motivación.
 
 ¿Por qué no sentir la música?
 
@@ -37,7 +37,7 @@ Un vez desarrollado el MVP, se evaluarán los siguientes pasos y mejoras a segui
 
 * Diseño de la interfaz.
 * Creación de retículas más complejas.
-* Customización de los sonidos asociados a los lugares de la retícula.
+* Personalización de los sonidos asociados a los lugares de la retícula.
 * Inclusión de sonidos personalizados y propios del usuario en la retícula, mediante grabación de audio o adición de pista de audio.
 * Creación de una segunda aplicación para añadir características más complejas como modificar los sonidos en tiempo real.
 * Utilización de gestos para hacer diferentes acciones sobre una misma posición de la retícula y, por lo tanto, sobre un mismo sonido. Por ejemplo, al girar el móvil a izquierda o derecha, disminuir o aumentar el tempo del sonido, respectivamente.
@@ -55,7 +55,7 @@ En caso de obtener un rendimiento bajo o, llegados a cierto punto, querer añadi
     * [DL SOUNDS](https://www.dl-sounds.com/)
     * [musicradar](https://www.musicradar.com/news/tech/free-music-samples-download-loops-hits-and-multis-627820)
 
-* Usos similares y motivacionales:
+* Usos similares y motivaciones:
     * [Wikipedia - Theremín](https://es.wikipedia.org/wiki/Therem%C3%ADn)
     * [GyroSynth](https://itunes.apple.com/us/app/gyrosynth/id386527164?mt=8)
 
