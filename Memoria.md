@@ -58,8 +58,8 @@ Se realizan prueba con las diferentes librerías encontrando algunas problemas e
 ### Desarrollo de tareas
 
 Durante el desarrollo nos encontramos con algunos problemas minoritarios como la recogida de datos del acelerómetro, la cual es diferente en iOS y Android.
-## Aplicación final
-### Brain storming
+# Aplicación final
+## Brain storming
 Una vez entregado el prototipo se vuelve a una fase de Brain-Storming en la que se debaten las nuevas funcionalidades o mejoras para añadir al prototipo. 
 
 Por un lado se piensa en mejoras de funcionalidad:
@@ -71,21 +71,21 @@ Por otro lado se piensa en añadir nuevas funcionalidades y posibilidades para e
 * Sonidos personalizados mediante grabación.
 * Realidad aumentada.
 
-### Investigación
+## Investigación
 Se investigan las nuevas funcionalidades, Realidad Aumentada y personalización de sonidos. La realidad aumentada se descarta debido a la complejidad y al tiempo hasta la entrega del proyecto. Junto con otras asignaturas se hace imposible implementar esa función.
-## Implementación de la aplicación final
-### Reparto de tareas
+# Implementación de la aplicación final
+## Tareas
 
 * Inclusión de nuevos gestos
 * Mejora de la interfaz
 * Inclusión de varias retículas, cada una con diferentes sonidos.
 * Personalización de sonidos.
 
-### Desarrollo de tareas
+## Desarrollo de tareas
 Para desarrollar estas nuevas tareas seguimos la misma organización que en el prototipo.
 El único problema que encontramos en la implementación de las mejoras es que Android tiene dificultades para correr la aplicación correctamente con varias retículas mientras que en iOS funciona a la perfección.
 
-## Análisis postmórtem + Wiki
+# Análisis postmórtem + Wiki
 Durante el desarrollo del proyecto se ha ido documentando la Wiki con las tecnologías y los métodos utilizados en el proyecto así como actualizando la descripción de la aplicación cuando surgieron cambios.
 
 Una vez acabada la aplicación se ha revisado la wiki y completada junto con la memoria o análisis postmortem. 
