@@ -1,5 +1,3 @@
-# Análisis Postmortem
-
 ## Introducción
 Con la idea de realizar una aplicación con la que poder experimentar en lo referente a la interacción con el entorno y con el procesamiento de información multimedia, tuvimos la idea de realizar una aplicación que genera sonidos y música a partir del movimiento. El proyecto no debía llevar demasiado tiempo y debían emplearse tecnologías accesibles. Las limitaciones de las tecnologías que empleamos nos hicieron replantear el proyecto hasta un concepto algo más simple que el original, produciendo una aplicación capaz de reproducir sonidos, ya sea una sola vez o en bucle. Se asocian distintos sonidos a distintas zonas alrededor del usuario utilizando para ello el giroscopio.
 
