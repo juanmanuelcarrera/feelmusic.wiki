@@ -53,7 +53,7 @@ Disponer de una línea de desarrollo dedicada a la corrección de errores permit
 
 ### Proceso
 
-Para implementar una nueva feature, hacer un branch de la rama develop y una vez teminada crear un pull-request a la rama develop.
+Para implementar una nueva feature, hacer un branch de la rama develop y una vez terminada crear un pull-request a la rama develop.
 Las ramas de release y master, serán aprobadas únicamente por LOS ADMINISTRADORES.
 
 
@@ -100,11 +100,11 @@ Issues que se han solucionado, no aplican o han quedado fuera del alcance de la 
 ### Creación de etiquetas
 
 Cuando una nueva etiqueta sea necesaria:
-* Si el tema se encuentra definido, añadir la etiqueta con una autodescripción en el campo descripción de la misma. 
+* Si el tema se encuentra definido, añadir la etiqueta con una auto-descripción en el campo descripción de la misma. 
 * Si el tema no se encuentra definido:
   * Crear el nuevo tema y añadirlo a la lista.
   * Especificar el tema que trataran las etiquetas.
-  * Añadir la etiqueta con una autodescripción en el campo descripción de la misma.
+  * Añadir la etiqueta con una auto-descripción en el campo descripción de la misma.
 
 ### Lanzar releases con GitHub y Travis
 
