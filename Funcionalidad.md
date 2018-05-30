@@ -1,4 +1,4 @@
-Feelmusic permite al usuario poder generar sonidos mediante el movimiento del smartphone. Estos movimiento se han mapeado generando gestos que permiten usar las librerías para generar un tipo u otro de sonido. La combinación de estos gestos para generar una melodía al gusto depende del usuario. También ofrece la posibilidad de utilizar sonidos personales que no incluye la aplicación a priori. Mediante una libreria permite grabar y utilizar estos sonidos.
+Feelmusic permite al usuario poder generar sonidos mediante el movimiento del smartphone. Estos movimiento se han mapeado generando gestos que permiten usar las librerías para generar un tipo u otro de sonido. La combinación de estos gestos para generar una melodía al gusto depende del usuario. También ofrece la posibilidad de utilizar sonidos personales que no incluye la aplicación a priori. Mediante una librería permite grabar y utilizar estos sonidos.
 
 ## Gestos
 
@@ -24,11 +24,11 @@ Feelmusic permite al usuario poder generar sonidos mediante el movimiento del sm
 
 ### Cambio de retícula:
 
-* **One/Two/Three/Four:** Cada botón lleva a una retícula diferente. En iOS la aplicacíón funciona correctamente con las 4 retículas mientras que en Android es demasiado lenta y da problemas. 
+* **One/Two/Three/Four:** Cada botón lleva a una retícula diferente. En iOS la aplicación funciona correctamente con las 4 retículas mientras que en Android es demasiado lenta y da problemas. 
 
 ### Probar sonido:
 
-* **Sound1/SoundR2:** Estos dos bótones se crearon para depuración. Para poder comprobar si el fallo está en  el mapeo de los gestos o en el sonido, ya sea grabado o de la aplicación. De este modo si el fallo es de los gestos, el sonido sí se reproducira mediante estos botones, mientras que si no el problema está en el archivo de sonido o en la reproducción.
+* **Sound1/SoundR2:** Estos dos botones se crearon para depuración. Para poder comprobar si el fallo está en  el mapeo de los gestos o en el sonido, ya sea grabado o de la aplicación. De este modo si el fallo es de los gestos, el sonido sí se reproducirá mediante estos botones, mientras que si no el problema está en el archivo de sonido o en la reproducción.
 
 
 
