@@ -85,7 +85,7 @@ Se investigan las nuevas funcionalidades, Realidad Aumentada y personalización 
 Para desarrollar estas nuevas tareas seguimos la misma organización que en el prototipo.
 El único problema que encontramos en la implementación de las mejoras es que Android tiene dificultades para correr la aplicación correctamente con varias retículas mientras que en iOS funciona a la perfección.
 
-# Análisis postmórtem + Wiki
+### Análisis postmórtem + Wiki
 Durante el desarrollo del proyecto se ha ido documentando la Wiki con las tecnologías y los métodos utilizados en el proyecto así como actualizando la descripción de la aplicación cuando surgieron cambios.
 
 Una vez acabada la aplicación se ha revisado la wiki y completada junto con la memoria o análisis postmortem. 
