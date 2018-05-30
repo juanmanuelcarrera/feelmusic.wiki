@@ -16,9 +16,9 @@ En resumen la idea de los gestos permitiría más funcionalidades y más interac
 Entonces se empieza a pensar en varias funcionalidades que puede tener nuestra aplicación cómo hacer sonidos por gestos o grabar, entre otras. Esta discusión de funcionalidades nos ayuda a elegir mejor las tecnologías que vamos a utilizar, 
 #### Tecnologías
 Una vez concretada la idea, empezamos a decidir qué tecnologías utilizar o en qué patrones y frameworks nos vamos a apoyar para realizar nuestro proyecto.
-#### Entorno de trabajo:
+#### Entorno de trabajo
 Se utiliza GitHub. Esta decisión viene dada como requisito del proyecto para facilitar el seguimiento del trabajo. Sin este requisito hubiéramos optado seguramente por la misma herramienta o Bitbucket en su defecto.
-#### Aplicación:
+#### Aplicación
 Desde un principio se decide utilizar el framework React Native para aplicaciones móviles, ya que facilita mucho el desarrollo en nativo, es simple, y dispone de librerías para interactuar con los sensores del teléfono móvil, que es en lo que se basa nuestra aplicación. Además de ofrecer un core común para Android e  iOS.
 ### Diseño del prototipo
 En esta fase se decide utilizar “Redux” para organizar la arquitectura de la aplicación de manera similar al Modelo-Vista-Controlador, conocido por todos los integrantes del grupo, pero de manera más eficiente.
