@@ -73,15 +73,15 @@ Por otro lado se piensa en añadir nuevas funcionalidades y posibilidades para e
 
 ## Investigación
 Se investigan las nuevas funcionalidades, Realidad Aumentada y personalización de sonidos. La realidad aumentada se descarta debido a la complejidad y al tiempo hasta la entrega del proyecto. Junto con otras asignaturas se hace imposible implementar esa función.
-# Implementación de la aplicación final
-## Tareas
+## Implementación de la aplicación final
+### Tareas
 
 * Inclusión de nuevos gestos
 * Mejora de la interfaz
 * Inclusión de varias retículas, cada una con diferentes sonidos.
 * Personalización de sonidos.
 
-## Desarrollo de tareas
+### Desarrollo de tareas
 Para desarrollar estas nuevas tareas seguimos la misma organización que en el prototipo.
 El único problema que encontramos en la implementación de las mejoras es que Android tiene dificultades para correr la aplicación correctamente con varias retículas mientras que en iOS funciona a la perfección.
 
