@@ -1,4 +1,24 @@
+## Requisitos para compilación
+* NodeJS
+
 ## Android
+
+### Requisitos para compilación
+* Build Tools API 23
+* Build Tools API 26
+
+Para Android ofrecemos una APK precompilada en la sección de releases que se puede encontrar aquí: https://github.com/juanmanuelcarrera/feelmusic/releases
+
+Si se quiere compilar igualmente, realizar el siguiente procedimiento
+
+1. Clonamos el proyecto `git@github.com:juanmanuelcarrera/feelmusic.git`.
+2. Nos situamos en la carpeta root del proyecto.
+3. Ejecutamos los pasos de configuración listados en la web de [React Native](https://facebook.github.io/react-native/docs/getting-started.html), exceptuando el paso "Creating a new application".
+4. Ejecutamos el comando `npm install`.
+6. Nos aseguramos de que el teléfono esta conectado al PC y con las opciones de desarrollador y USB Debugging activadas
+7. Aseguramos que el servidor ADB esta activo con `adb devices`.
+8. Ejecutamos `react-native run-android`.
+
 
 ## iOS
 La app en iOS no se ha podido compilar para producción, puesto que es necesario una cuenta de desarrollador de iOS. Para ejecutar al app en un dispositivo iOS, necesitamos un dispositivo con MacOS, para poder instalar Xcode y los SDK's de iOS.
