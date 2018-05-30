@@ -27,7 +27,10 @@ Aunque existen varias formas de implementar "Flux" esta es la mas utilizada sien
 
 
 ## Lenguajes
+
 * JSX: Un lenguaje que acompaña a React, el cual es un lenguaje que permite fácilmente conectar la lógica de la aplicación con los elementos que se muestran en la vista en tiempo real.
+
+* ECMA6 Es el nuevo estándar de JavaScript, el cual utilizamos para programar la lógica de la aplicación. Es mas sencillo y eficaz que el antiguo.
 
 ## Frameworks
 
