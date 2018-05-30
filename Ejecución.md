@@ -16,4 +16,10 @@ A continuación, tenemos que bajarnos el proyecto en nuestro dispositivo y compi
     6.3. Pulsamos en `feelmusic` y comprobamos el apartado `signing`. Debemos tener la app firmada.
     6.4. Pulsamos en `Run` para ejecutar la aplicación en nuestro dispositivo.
 
+1. Dog
+    1. German Shepherd
+    2. Belgian Shepherd
+        1. Malinois
+        2. Groenendael
+        3. Tervuren
 
