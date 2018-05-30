@@ -3,10 +3,7 @@ Con la idea de realizar una aplicación con la que poder experimentar en lo refe
 
 El uso de tecnologías desconocidas para varios miembros del equipo, junto a la falta de experiencia trabajando en el apartado de procesamiento de multimedia y de control de gestos de un dispositivo, ha producido ciertos problemas en el producto final que no han podido ser solucionados por falta de tiempo. Para que otros puedan saber con antelación lo que a nosotros nos ha llevado aprender semanas, escribimos este documento.
 
-En el punto 3 se describe cronológicamente el desarrollo del proyecto sin entrar en detalle en las tecnologías y metodologías utilizadas. Estas se describen en profundidad en los demás apartados de la wiki.
-
-Enlace wiki: https://github.com/juanmanuelcarrera/feelmusic/wiki
-
+En el punto 3 se describe cronológicamente el desarrollo del proyecto sin entrar en detalle en las tecnologías y metodologías utilizadas. Estas se describen en profundidad en los demás apartados de la [wiki](https://github.com/juanmanuelcarrera/feelmusic/wiki/Caracter%C3%ADsticas-t%C3%A9cnicas).
 
 ## Desarrollo del proyecto
 ### Brain-Storming
