@@ -85,12 +85,12 @@ Se investigan las nuevas funcionalidades, Realidad Aumentada y personalización 
 Para desarrollar estas nuevas tareas seguimos la misma organización que en el prototipo.
 El único problema que encontramos en la implementación de las mejoras es que Android tiene dificultades para correr la aplicación correctamente con varias retículas mientras que en iOS funciona a la perfección.
 
-### Análisis postmórtem + Wiki
+# Análisis postmórtem
 Durante el desarrollo del proyecto se ha ido documentando la Wiki con las tecnologías y los métodos utilizados en el proyecto así como actualizando la descripción de la aplicación cuando surgieron cambios.
 
 Una vez acabada la aplicación se ha revisado la wiki y completada junto con la memoria o análisis postmortem. 
 
-# Análisis de las causas de los problemas 
+## Análisis de las causas de los problemas 
 * **Acelerómetro**: Se ve la dificultad para mapear los sonidos ante una aceleración espontánea en uno de los ejes. Esto es debido a que el valor de la aceleración sube y baja demasiado rápido al realizarse en un periodo de tiempo de 1 segundo o menos, y por otro lado a que es difícil que el usuario haga el movimiento siempre con la misma aceleración. Los valores suben y bajan tan rápido que ni siquiera nos da tiempo a verlos en la interfaz para poder establecer un rango en el que cambiar de sonido. 
 
 * **Sonido**: Se encontró que algunos tipos de archivos no son reproducidos por la librería RNSound, funcionando MP3 y WAV. Otro problema encontrado fue una incompatibilidad entre iOS y esta librería, que necesita el uso de “require” para la inclusión de los sonidos.
@@ -101,7 +101,7 @@ Una vez acabada la aplicación se ha revisado la wiki y completada junto con la 
 
 * **Varias retículas en Android**: En Android la aplicación funciona demasiado lento cuando se utilizan cuatro retículas debido a la carga de procesamiento.
 
-# Impacto y daños causados 
+## Impacto y daños causados 
 * **Acelerómetro**: El mapeo de los datos del acelerómetro tuvo un impacto importante en el desarrollo del proyecto ya que nos obligó a cambiar el diseño de la aplicación respecto a cómo reproducir los sonidos.Esto implicó utilizar los gestos de otra manera, obligando también a disminuir la posibilidad de sonidos. Se pasa de utilizar una retícula con 4 sonidos en cada sección a utilizar una retícula con un sonido en cada sección. Por otro lado el equipo se dió cuenta de esta limitación en una primera fase de pruebas antes de empezar a desarrollar la aplicación. De esta manera el efecto fue solo cambiar de idea de diseño, sin tener que volver a implementar ninguna parte de la aplicación.
 
 * **Sonido**: Los formatos de los archivos de audio provocaron una reducción de las posibilidades que había. La mayoría de los samples tienen formatos que no son aceptados por la librería usada. El problema del “require” fue importante, pues no se podía reproducir ningún sonido en iOS.
