@@ -6,7 +6,9 @@ El uso de tecnologías desconocidas para varios miembros del equipo, junto a la 
 En el punto 3 se describe cronológicamente el desarrollo del proyecto sin entrar en detalle en las tecnologías y metodologías utilizadas. Estas se describen en profundidad en los demás apartados de la [wiki](https://github.com/juanmanuelcarrera/feelmusic/wiki/Caracter%C3%ADsticas-t%C3%A9cnicas).
 
 # Desarrollo del proyecto
-## Brain-Storming
+
+## Brain Storming
+
 ### Ideas para la aplicación
 En una primera reunión entre los miembros del grupo se debate hacia dónde enfocar la aplicación teniendo en cuenta el requisito de utilizar tecnologías multimedia. 
 En este momento surgen dos ideas principales, hacer música con el teléfono móvil mediante gestos o hacer música con el teléfono móvil mediante el mapeo de movimientos del usuario mientras hace “footing”.  Entre estas dos ideas se decide llevar a cabo la de hacer música con gestos, ya que nos pareció a los cuatro miembros que se podría hacer una aplicación más entretenida y divertida. La razón de descartar la otra idea es que como se trata de un proyecto en un corto periodo de tiempo nos pareció que iba a ser difícil conseguir un movimiento armónico a partir de los movimiento de un corredor, además de que la música se compondría de forma aleatoria por los movimientos del corredor no permitiendo a este ser partícipe de la creación musical en mayor medida que asignando un ritmo, corriendo más despacio o más deprisa.
@@ -16,10 +18,11 @@ En resumen la idea de los gestos permitiría más funcionalidades y más interac
 Entonces se empieza a pensar en varias funcionalidades que puede tener nuestra aplicación cómo hacer sonidos por gestos o grabar, entre otras. Esta discusión de funcionalidades nos ayuda a elegir mejor las tecnologías que vamos a utilizar, 
 ### Tecnologías
 Una vez concretada la idea, empezamos a decidir qué tecnologías utilizar o en qué patrones y frameworks nos vamos a apoyar para realizar nuestro proyecto.
-#### Entorno de trabajo
+### Entorno de trabajo
 Se utiliza GitHub. Esta decisión viene dada como requisito del proyecto para facilitar el seguimiento del trabajo. Sin este requisito hubiéramos optado seguramente por la misma herramienta o Bitbucket en su defecto.
 ### Aplicación
 Desde un principio se decide utilizar el framework React Native para aplicaciones móviles, ya que facilita mucho el desarrollo en nativo, es simple, y dispone de librerías para interactuar con los sensores del teléfono móvil, que es en lo que se basa nuestra aplicación. Además de ofrecer un core común para Android e  iOS.
+# El prototipo
 ## Diseño del prototipo
 En esta fase se decide utilizar “Redux” para organizar la arquitectura de la aplicación de manera similar al Modelo-Vista-Controlador, conocido por todos los integrantes del grupo, pero de manera más eficiente.
 
@@ -44,7 +47,7 @@ Se realizan prueba con las diferentes librerías encontrando algunas problemas e
 
 * Travis: A mitad del proceso de implementación del prototipo se empieza a utilizar Travis consiguiendo montar la aplicación en un servidor para hacer pruebas de compilación del mismo. Solo se admiten pull request de las ramas si Travis ejecuta de manera satisfactoria sus pruebas.
 
-### Reparto de tareas
+### Tareas
 
 * Arquitectura e integración
 * Giroscopio
@@ -56,7 +59,7 @@ Se realizan prueba con las diferentes librerías encontrando algunas problemas e
 
 Durante el desarrollo nos encontramos con algunos problemas minoritarios como la recogida de datos del acelerómetro, la cual es diferente en iOS y Android.
 ## Aplicación final
-### BrainStorming
+### Brain storming
 Una vez entregado el prototipo se vuelve a una fase de Brain-Storming en la que se debaten las nuevas funcionalidades o mejoras para añadir al prototipo. 
 
 Por un lado se piensa en mejoras de funcionalidad:
