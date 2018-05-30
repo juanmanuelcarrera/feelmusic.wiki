@@ -106,3 +106,7 @@ Cuando una nueva etiqueta sea necesaria:
   * Especificar el tema que trataran las etiquetas.
   * Añadir la etiqueta con una autodescripción en el campo descripción de la misma.
 
+### Lanzar releases con GitHub y Travis
+
+Cuando se asigna una etiqueta a un commit, Travis lanzará el proceso de compilación (Aunque en ocasiones falla debido a errores de comunicación al descargas las dependencias necesarias por parte de Android) y publicará el APK sin firmar en la página de releases del proyecto. Hemos automatizado este proceso para que no haya que hacer nada cuando una APK final este lista para ser distribuida.
+
