@@ -110,3 +110,5 @@ Cuando una nueva etiqueta sea necesaria:
 
 Cuando se asigna una etiqueta a un commit, Travis lanzará el proceso de compilación (Aunque en ocasiones falla debido a errores de comunicación al descargas las dependencias necesarias por parte de Android) y publicará el APK sin firmar en la página de releases del proyecto. Hemos automatizado este proceso para que no haya que hacer nada cuando una APK final este lista para ser distribuida.
 
+Las releases para Android sin firmar se pueden encontrar aquí: https://github.com/juanmanuelcarrera/feelmusic/releases
+
